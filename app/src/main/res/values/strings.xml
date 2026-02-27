@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">HydraMe</string>
+    <string name="target">Target</string>
+    <string name="current">Current</string>
+    <string name="add_1_cup">+1 cup</string>
+    <string name="reset">Reset</string>
+</resources>
